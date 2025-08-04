@@ -17,6 +17,7 @@ class LinkList {
 	}
 
 	append(value) {
+		// r1
 		const newNode = new Node(value);
 		if (this.head === null) {
 			this.head = newNode;
@@ -31,6 +32,7 @@ class LinkList {
 
 	join(separator) {
 		if (this.head === null) {
+			// r2
 			console.log('list is Empty');
 			return;
 		}
